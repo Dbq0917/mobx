@@ -84,7 +84,26 @@ test("correct api should be exposed", function () {
             "when",
             "_startAction",
             "_endAction",
-            "override"
+            "override",
+            "INVENTORY_PIPELINE_MARKER",
+            "INVENTORY_PIPELINE_FORMAT",
+            "INVENTORY_PIPELINE_SCHEMA_VERSION",
+            "INVENTORY_CHECKPOINT_MARKER",
+            "INVENTORY_LEASE_MARKER",
+            "InventoryStepTimeoutError",
+            "MemoryPipelineStorage",
+            "LocalStoragePipelineStorage",
+            "isPipelineQuotaError",
+            "createDefaultPipelineStorage",
+            "createEmptyInventoryDocument",
+            "normalizeInventoryDocument",
+            "serializeInventoryEnvelope",
+            "createInventoryEnvelope",
+            "parseInventoryDocument",
+            "parseInventoryCheckpoint",
+            "parseInventoryLease",
+            "PersistentInventoryPipeline",
+            "createInventoryPipeline"
         ].sort()
     )
 })

@@ -167,3 +167,5 @@ if (__DEV__ && typeof __MOBX_DEVTOOLS_GLOBAL_HOOK__ === "object") {
         $mobx
     })
 }
+
+export * from "./persistent-pipeline"
