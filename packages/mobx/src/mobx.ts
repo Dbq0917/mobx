@@ -167,3 +167,7 @@ if (__DEV__ && typeof __MOBX_DEVTOOLS_GLOBAL_HOOK__ === "object") {
         $mobx
     })
 }
+
+// Versioned, persistent, cross-window shared state with migration and
+// quota-resilient writes (see src/persistent-state).
+export * from "./persistent-state"

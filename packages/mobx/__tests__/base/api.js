@@ -84,7 +84,37 @@ test("correct api should be exposed", function () {
             "when",
             "_startAction",
             "_endAction",
-            "override"
+            "override",
+            // Persistent shared-state / kanban board layer (src/persistent-state)
+            "DEFAULT_KANBAN_TICKETS",
+            "ENVELOPE_FORMAT",
+            "ENVELOPE_MARKER",
+            "KANBAN_BOARD_NAME",
+            "KANBAN_FILTER_GROUPS",
+            "KANBAN_SCHEMA_VERSION",
+            "LocalStorageAdapter",
+            "MemoryStorage",
+            "MemorySyncBus",
+            "PersistentSharedState",
+            "WebSyncBus",
+            "createDefaultExpanded",
+            "createDefaultFilters",
+            "createDefaultStorage",
+            "createDefaultSyncBus",
+            "createDefaultView",
+            "createEnvelope",
+            "createKanbanBoard",
+            "createPersistentSharedState",
+            "getKanbanBoard",
+            "isQuotaError",
+            "migrateKanbanState",
+            "normalizeKanbanFilters",
+            "parseStoredValue",
+            "resetKanbanBoardRegistry",
+            "selectFilteredTickets",
+            "selectKanbanGroups",
+            "serializeEnvelope",
+            "ticketMatchesFilters"
         ].sort()
     )
 })

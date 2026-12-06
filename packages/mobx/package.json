@@ -83,7 +83,7 @@
         "perf": "scripts/perf.sh",
         "perf-decorator": "tsc -p ./__tests__/perf/tsconfig.decorator.json && node --expose-gc ./__tests__/perf/compiled/lazy-computed-decorator.js && node --expose-gc ./__tests__/perf/compiled/lazy-observable-decorator.js",
         "test:performance": "npm run perf && npm run perf-decorator",
-        "test:mixed-versions": "npm test -- --testRegex mixed-versions",
+        "test:mixed-versions": "jest --config jest.mixed-versions.config.js",
         "test:types": "tsc --noEmit",
         "test:coverage": "npm test -- -i --coverage",
         "test:check": "npm run test:types",
