@@ -277,7 +277,11 @@ let reactionScheduler: (fn: () => void) => void = f => f()
 
 export function runReactions() {
     // Trampolining, if runReactions are already running, new reactions will be picked up
-    if (globalState.inBatch > 0 || globalState.isRunningReactions) {
+    if (
+        globalState.inBatch > 0 ||
+        globalState.isRunningReactions ||
+        globalState.pendingReactions.length === 0
+    ) {
         return
     }
     reactionScheduler(runReactionsHelper)
